@@ -1,0 +1,4 @@
+.DS_Store
+.cowork-temp/
+.openclaw/
+SDL2_frameworks/
